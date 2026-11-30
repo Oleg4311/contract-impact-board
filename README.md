@@ -100,7 +100,7 @@ npm run e2e         # браузерные тесты (Playwright + axe)
 
 Страница публикуется на GitHub Pages; после каждого деплоя workflow проверяет опубликованную версию (`release-receipt`, сверка коммита) и гоняет e2e на живом адресе.
 
-Лицензия: MIT. Сделано с помощью Claude.
+Лицензия: MIT.
 
 ---
 
@@ -112,4 +112,4 @@ npm run e2e         # браузерные тесты (Playwright + axe)
 - Browser board (everything is computed locally) and a single-file zero-dependency CLI: `node contract-impact.mjs old.yaml new.yaml consumers.yaml --fail-on broken`.
 - Not a replacement for oasdiff: a subset of its rules, local `$ref` only, exact operation matching.
 
-Releases carry SHA-256 sums and build provenance (`gh attestation verify`). MIT licensed. Built with Claude.
+Releases carry SHA-256 sums and build provenance (`gh attestation verify`). MIT licensed.
